@@ -42,7 +42,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['묵은지', '돼지고기 앞다리살', '두부', '대파', '청양고추', '다진마늘', '고춧가루', '새우젓'],
     allergens: ['돼지고기', '대두', '갑각류'],
     allergyNote: '김치 양념과 간 맞추기에 사용된 새우젓(갑각류) 및 두부(대두), 돼지고기 알레르기에 유의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kimchi-jjigae.jpg?width=800',
+    image: 'https://bigasiasupermarket.com.au/cdn/shop/articles/20260601132300-kimchi-20pork-20tofu-20stew-20-kimchi-20jjigae.png?v=1780320905',
     emoji: '🍲'
   },
   {
@@ -87,7 +87,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['영계 닭', '찹쌀', '인삼', '대추', '황기', '통마늘', '밤', '대파'],
     allergens: ['닭고기', '견과류'],
     allergyNote: '닭고기 알레르기 및 속재료로 들어가는 밤(견과류) 성분을 확인하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Samgyetang_1.jpg?width=800',
+    image: 'https://semie.cooking/image/contents/recipe/qk/pd/ssoqauac/IRD/121176530qdaz.jpg',
     emoji: '🍗'
   },
   {
@@ -102,7 +102,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['고구마 당면', '시금치', '당근', '양파', '표고버섯', '소고기', '간장', '참기름', '통깨'],
     allergens: ['대두', '밀'],
     allergyNote: '볶음 간장 양념에 대두와 밀 성분이 들어있습니다.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Korean_noodles-Japchae-01.jpg?width=800',
+    image: 'https://nutriscan.app/calories-nutrition/images/japchae-8cc7d.webp',
     emoji: '🍜'
   },
   {
