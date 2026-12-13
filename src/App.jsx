@@ -34,14 +34,19 @@ const CATEGORY_THEMES = {
 
 function FoodImage({ food, className = '', compact = false }) {
   const [imgFailed, setImgFailed] = useState(false);
+  const fallbackSrc = food?.id
+    ? `/api/food-image?id=${encodeURIComponent(food.id)}&name=${encodeURIComponent(food?.name || '')}`
+    : '';
+  const [imageSrc, setImageSrc] = useState(food?.image || fallbackSrc);
 
   useEffect(() => {
     setImgFailed(false);
-  }, [food?.image, food?.id]);
+    setImageSrc(food?.image || fallbackSrc);
+  }, [food?.image, food?.id, fallbackSrc]);
 
   const theme = CATEGORY_THEMES[food?.category] || CATEGORY_THEMES['한식'];
 
-  if (!food?.image || imgFailed) {
+  if (imgFailed || !imageSrc) {
     return (
       <div
         className={`bg-gradient-to-br ${theme.bg} flex flex-col items-center justify-center text-center select-none p-2 ${className}`}
@@ -67,10 +72,16 @@ function FoodImage({ food, className = '', compact = false }) {
 
   return (
     <img
-      src={food.image}
       alt={food.name}
       loading="lazy"
-      onError={() => setImgFailed(true)}
+      onError={() => {
+        if (fallbackSrc && imageSrc !== fallbackSrc) {
+          setImageSrc(fallbackSrc);
+        } else {
+          setImgFailed(true);
+        }
+      }}
+      src={imageSrc}
       className={className}
     />
   );
