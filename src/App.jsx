@@ -95,7 +95,15 @@ export default function App() {
   const [showDataModal, setShowDataModal] = useState(false);
 
   // Persistent Data States (localStorage)
-  const [foods, setFoods] = useState(() => loadStorage(STORAGE_KEYS.FOODS, INITIAL_FOOD_DATABASE));
+  const [foods, setFoods] = useState(() => {
+    const savedFoods = loadStorage(STORAGE_KEYS.FOODS, INITIAL_FOOD_DATABASE);
+    const repairedImageIds = new Set(['jp-4', 'jp-6', 'cn-2', 'cn-9', 'ws-9', 'sea-4', 'sea-5', 'sea-9']);
+    const latestById = new Map(INITIAL_FOOD_DATABASE.map((item) => [item.id, item]));
+    // Refresh only the eight affected image fields, including data already saved in localStorage.
+    return savedFoods.map((item) => repairedImageIds.has(item.id) && latestById.has(item.id)
+      ? { ...item, image: '' }
+      : item);
+  });
   const [likedIds, setLikedIds] = useState(() => loadStorage(STORAGE_KEYS.LIKED, ['kr-1', 'jp-4', 'ws-4']));
   const [viewCounts, setViewCounts] = useState(() => loadStorage(STORAGE_KEYS.VIEWS, {}));
   const [userAllergies, setUserAllergies] = useState(() => loadStorage(STORAGE_KEYS.ALLERGIES, []));

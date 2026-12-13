@@ -224,7 +224,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['생연어', '쌀밥', '양파 슬라이스', '무순', '쯔유 간장', '생와사비', '김가루'],
     allergens: ['생선', '대두', '밀'],
     allergyNote: '주재료인 연어(생선) 및 쯔유 소스의 대두, 밀 성분에 유의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sakedon.jpg?width=800',
+    image: '',
     emoji: '🐟'
   },
   {
@@ -254,7 +254,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['메밀면', '가쓰오부시 쯔유', '무즙', '쪽파', '와사비', '김가루'],
     allergens: ['밀', '대두', '생선'],
     allergyNote: '메밀면의 밀 함량과 쯔유 국물의 가쓰오부시(생선), 대두 성분을 확인하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zaru_soba.jpg?width=800',
+    image: '',
     emoji: '🥢'
   },
   {
@@ -346,7 +346,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['중화면', '오징어', '새우', '홍합', '청경채', '양배추', '고춧가루', '돼지고기'],
     allergens: ['밀', '갑각류', '생선', '돼지고기'],
     allergyNote: '중화면(밀), 새우(갑각류), 오징어·홍합(어패류), 육수 베이스의 돼지고기 성분에 유의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jjamppong.jpg?width=800',
+    image: '',
     emoji: '🌶️'
   },
   {
@@ -451,7 +451,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['마라샹궈 소스', '소고기', '새우', '연근', '청경채', '분모자', '건두부', '땅콩', '고수'],
     allergens: ['땅콩', '갑각류', '대두', '밀'],
     allergyNote: '고명으로 올라가는 볶음 땅콩과 새우(갑각류), 건두부(대두) 등 알레르기 성분을 꼭 확인하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mala_xiang_guo.jpg?width=800',
+    image: '',
     emoji: '🌶️'
   },
   {
@@ -603,7 +603,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['치아바타 빵', '그릴드 닭가슴살', '바질 페스토(바질·잣)', '모짜렐라 치즈', '선드라이 토마토'],
     allergens: ['밀', '닭고기', '우유', '견과류'],
     allergyNote: '바질 페스토에 잣(견과류)과 치즈(우유)가 들어가며 빵(밀), 닭고기 알레르기에 유의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_pesto_panini.jpg?width=800',
+    image: '',
     emoji: '🥪'
   },
   {
@@ -680,7 +680,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['안남미 밥', '닭가슴살', '새우', '계란프라이', '케찹마니스', '삼발 소스', '샬롯', '오이'],
     allergens: ['갑각류', '난류', '닭고기', '대두', '생선'],
     allergyNote: '새우(갑각류), 계란(난류), 닭고기, 케찹마니스(대두), 삼발 소스 속 새우 페이스트에 주의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_goreng_ayam_dan_udang.jpg?width=800',
+    image: '',
     emoji: '🍳'
   },
   {
@@ -695,7 +695,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['소프트쉘 크랩(게)', '옐로우 커리 페이스트', '계란', '코코넛 밀크', '양파', '셀러리', '홍고추', '쌀밥'],
     allergens: ['갑각류', '난류', '생선'],
     allergyNote: '주재료인 게(갑각류)와 부드러운 소스를 만드는 계란(난류), 커리 페이스트 속 새우·생선 성분에 주의하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pu_phat_phong_kari.jpg?width=800',
+    image: '',
     emoji: '🦀'
   },
   {
@@ -755,7 +755,7 @@ export const INITIAL_FOOD_DATABASE = [
     ingredients: ['다진 돼지고기', '홀리 바질', '태국 고추', '마늘', '굴소스', '피시소스', '계란프라이', '자스민 쌀밥'],
     allergens: ['돼지고기', '난류', '생선', '대두'],
     allergyNote: '돼지고기, 계란프라이(난류), 굴소스·피시소스(어패류·생선·대두) 알레르기를 확인하세요.',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Phat_kaphrao_mu_sap.jpg?width=800',
+    image: '',
     emoji: '🍛'
   },
   {
